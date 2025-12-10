@@ -1,0 +1,59 @@
+.placeorder-container {
+  width: 90%;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.placeorder-container h2{
+  text-align: center;
+}
+
+.order-summary h3{
+  text-align: center;
+}
+
+.customer-details input,
+.customer-details textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.customer-details h3 {
+  margin-top: 10px;
+}
+
+.order-summary {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.order-item-left {
+  display: flex;
+  gap: 10px;
+}
+
+.order-item img {
+  width: 60px;
+}
+
+.order-summary button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  background-color: orangered;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+}
